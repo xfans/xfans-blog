@@ -1,9 +1,10 @@
 {{ define "main" }}
 {{ $en := eq .Site.Language.Lang "en" }}
 <article class="article">
-<a class="back" href="{{ .Site.Home.RelPermalink }}">cd .. <span>{{ if $en }}Back home{{ else }}返回首页{{ end }}</span></a>
+<a class="back" href="{{ if $en }}{{ "en/" | relURL }}{{ else }}{{ "zh-cn/" | relURL }}{{ end }}">cd .. <span>{{ if $en }}Back home{{ else }}返回首页{{ end }}</span></a>
 <div class="article-meta">{{ partial "xfans/badge.html" . }}{{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}</div>
 <h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+{{ $post := . }}{{ with .Params.cover_image }}<figure class="article-cover"><img src="{{ . | relURL }}" alt="{{ $post.Params.cover_alt }}" width="960" height="540" decoding="async">{{ with $post.Params.cover_caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}
 {{ with .Params.author }}<div class="byline"><div class="avatar" aria-hidden="true">x</div><div class="name">{{ . }}</div></div>{{ end }}
 {{ $video := .Params.youtube_id }}{{ if and $video (findRE "^[a-zA-Z0-9_-]{11}$" $video) }}
 <section class="demo-video"><h2>{{ if $en }}Watch the original demo{{ else }}看原始演示视频{{ end }}</h2>

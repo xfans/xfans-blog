@@ -21,3 +21,13 @@ if(filter){
   toggle.addEventListener('click',()=>search(form.hidden));
   document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();search(true)}else if(e.key==='Escape'&&!form.hidden){search(false)}});
 }
+
+// Remember only an explicit click on a language switch.
+document.addEventListener('click', event => {
+  const link = event.target.closest('[data-lang-choice]');
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const choice = link.dataset.langChoice;
+  if (choice === 'en' || choice === 'zh') {
+    try { localStorage.setItem('xfans-language', choice); } catch {}
+  }
+});
