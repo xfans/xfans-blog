@@ -5,7 +5,7 @@
 {{- range .Data.Pages }}
   {{- $enHomePage := and .IsHome (eq .Site.Language.Lang "en") }}
   {{- $zhHomePage := .Params.localized_home }}
-  {{- if and (not .Sitemap.Disable) (or (not .IsHome) $enHomePage) }}
+  {{- if or (not .IsHome) $enHomePage }}
   <url>
     <loc>{{ if $enHomePage }}{{ $enHome }}{{ else }}{{ .Permalink }}{{ end }}</loc>
     {{- if not .Lastmod.IsZero }}
