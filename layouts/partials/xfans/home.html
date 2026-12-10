@@ -1,0 +1,34 @@
+{{ $en := eq .Site.Language.Lang "en" }}
+{{ $news := (where .Site.RegularPages "Section" "news").ByDate.Reverse }}
+{{ $brief := where $news "Params.source_kind" "official" }}{{ if not $brief }}{{ $brief = $news }}{{ end }}
+<section class="intro">
+<p class="prompt"><span class="accent">$</span> tail -f ai --for developers</p>
+{{ if $en }}
+<h1>AI news for developers who want to know what changed.</h1>
+<p class="intro-summary">Follow model releases, open weights, API updates, and coding tools. We start with official announcements and repositories, then look for practical tests that show where a tool works and where it falls short.</p>
+<p class="intro-summary">Read the key facts here: what changed, who can use it, and what to try. Original quotes and links are there when you want to check the source.</p>
+{{ else }}
+<h1>给开发者的 AI 资讯：出了什么，值不值得试。</h1>
+<p class="intro-summary">关注大模型发布、开放权重、API 更新和 AI 编程工具。先核对官方公告和仓库，再找真实使用经验，看清能做什么、有哪些限制。</p>
+<p class="intro-summary">不必追着链接看：正文交代关键变化、适用范围和试用入口，想核对时再看原文摘录和出处。</p>
+{{ end }}
+{{ if .Site.Params.preview }}<p class="preview-mark">{{ if $en }}Template preview · December 2026 sample issue{{ else }}模板预览 · 2026 年 12 月样刊{{ end }}</p>{{ end }}
+</section>
+<nav id="filters" class="filters" aria-label="{{ if $en }}Filter by topic{{ else }}按主题筛选{{ end }}">
+<button type="button" data-cat="all" aria-pressed="true">{{ if $en }}All{{ else }}全部{{ end }}</button>
+<button type="button" data-cat="models" aria-pressed="false">{{ if $en }}Models{{ else }}大模型{{ end }}</button>
+<button type="button" data-cat="api" aria-pressed="false">API</button>
+<button type="button" data-cat="open" aria-pressed="false">{{ if $en }}Open source{{ else }}开源{{ end }}</button>
+<button type="button" data-cat="coding" aria-pressed="false">{{ if $en }}AI coding{{ else }}AI 编程{{ end }}</button>
+<button type="button" data-cat="practice" aria-pressed="false">{{ if $en }}Field notes{{ else }}实测{{ end }}</button>
+</nav><form id="search-form" class="search-form" role="search" hidden><label for="query">{{ if $en }}Search this issue{{ else }}搜索本期资讯{{ end }}</label><input id="query" type="search" placeholder="{{ if $en }}Models, tools or keywords{{ else }}输入模型、工具或关键词{{ end }}"></form>
+<div class="section-title"><span>{{ if $en }}In brief{{ else }}本期速览{{ end }}</span><a href="#feed">{{ if $en }}Browse articles{{ else }}查看文章{{ end }}</a></div>
+<ul class="brief">{{ range first 3 $brief }}<li><a href="{{ .RelPermalink }}"><time class="time" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01-02" }}</time>{{ partial "xfans/badge.html" . }}<span>{{ .Title }}</span><span class="arrow" aria-hidden="true">›</span></a></li>{{ end }}</ul>
+<div class="section-title"><span>{{ if $en }}Articles{{ else }}文章{{ end }}</span></div>
+<section id="feed" class="feed" aria-live="polite">{{ range $news.GroupByDate "2006-01-02" }}
+<div class="day"><div class="day-label"><time datetime="{{ .Key }}">{{ slicestr .Key 5 }}</time></div><div>
+{{ range .Pages }}<article class="entry{{ if .Params.featured }} featured{{ end }}" data-cats="{{ delimit (.Params.topics | default slice) " " }}" data-search="{{ .Plain }}">
+{{ $entry := . }}{{ with .Params.cover_image }}<a class="entry-cover" href="{{ $entry.RelPermalink }}" aria-hidden="true" tabindex="-1"><img src="{{ . | relURL }}" width="960" height="540" loading="lazy" decoding="async" alt=""></a>{{ end }}
+<div class="meta">{{ partial "xfans/badge.html" . }}{{ with .Params.sources }}<span>{{ (index . 0).name }}</span>{{ end }}</div>
+<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>{{ $summary := .Params.card_summary | default (truncate 240 (.Summary | plainify)) | default .Description }}{{ with $summary }}<p class="entry-summary">{{ . }}</p>{{ end }}{{ if .Params.featured }}{{ partial "xfans/facts.html" . }}{{ end }}</article>{{ end }}
+</div></div>{{ end }}<p id="no-results" hidden>{{ if $en }}No matching articles.{{ else }}没有匹配的文章。{{ end }}</p></section>
