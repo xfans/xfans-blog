@@ -1,0 +1,1 @@
+{{ define "main" }}<section class="article"><h1>{{ .Title }}</h1><div class="prose">{{ .Content }}</div><ul class="notes">{{ range .Pages.ByDate.Reverse }}<li><a href="{{ .RelPermalink }}"><span class="date">{{ if not .Date.IsZero }}{{ .Date.Format "2006-01-02" }}{{ end }}</span>{{ .Title }}</a></li>{{ end }}</ul></section>{{ end }}

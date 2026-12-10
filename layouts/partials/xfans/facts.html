@@ -1,0 +1,1 @@
+{{ with .Params.facts }}<dl class="kv">{{ range . }}<dt>{{ .label }}</dt><dd>{{ .value }}</dd>{{ end }}</dl>{{ end }}

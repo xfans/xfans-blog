@@ -1,0 +1,1 @@
+{{ $en := eq .Site.Language.Lang "en" }}{{ if eq .Params.source_kind "official" }}<span class="tag t-official">{{ if $en }}Official{{ else }}官方公告{{ end }}</span>{{ else if eq .Params.source_kind "practice" }}<span class="tag t-test">{{ if $en }}Field notes{{ else }}开发者实践{{ end }}</span>{{ end }}
