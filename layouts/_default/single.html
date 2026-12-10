@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ $en := eq .Site.Language.Lang "en" }}
+<article class="article">
+<a class="back" href="{{ .Site.Home.RelPermalink }}">cd .. <span>{{ if $en }}Back home{{ else }}返回首页{{ end }}</span></a>
+<div class="article-meta">{{ partial "xfans/badge.html" . }}{{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}</div>
+<h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+{{ with .Params.author }}<div class="byline"><div class="avatar" aria-hidden="true">x</div><div class="name">{{ . }}</div></div>{{ end }}
+{{ if .Params.facts }}<section class="tldr" aria-label="TL;DR"><div class="label">TL;DR</div>{{ partial "xfans/facts.html" . }}</section>{{ end }}
+<div class="prose">{{ .Content }}</div>
+{{ with .Params.sources }}<section class="refs"><h2 class="label">{{ if $en }}Original sources{{ else }}参考与原始出处{{ end }}</h2><ol>{{ range $i,$s := . }}<li><span class="n">[{{ add $i 1 }}]</span><span class="tag">{{ $s.kind }}</span><a href="{{ $s.url }}">{{ $s.name }}</a></li>{{ end }}</ol></section>{{ end }}
+</article>{{ end }}

@@ -1,0 +1,2 @@
+{{ $en := eq .Site.Language.Lang "en" }}
+<footer class="site-footer"><div class="wrap footer-inner"><span>© {{ now.Year }} xfans.me</span><span class="legend"><span class="tag t-official">{{ if $en }}Official{{ else }}官方公告{{ end }}</span> <span class="tag t-test">{{ if $en }}Field notes{{ else }}开发者实践{{ end }}</span></span>{{ with .Site.Home.OutputFormats.Get "RSS" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}</div></footer>

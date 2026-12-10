@@ -1,0 +1,1 @@
+{{ define "main" }}<section class="article"><h1>404</h1><p>{{ if eq .Site.Language.Lang "en" }}This page does not exist.{{ else }}这个地址不存在。{{ end }}</p><p><a class="back" href="{{ .Site.Home.RelPermalink }}">{{ if eq .Site.Language.Lang "en" }}Go to AI news{{ else }}去 AI 资讯首页{{ end }}</a></p></section>{{ end }}

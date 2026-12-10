@@ -1,4 +1,19 @@
 theme = 'mainroad'
+baseURL = 'https://xfans.me/'
+title = 'xfans.me'
+defaultContentLanguage = 'zh'
+defaultContentLanguageInSubdir = false
+
+[languages.zh]
+languageCode = 'zh-CN'
+languageName = '中文'
+weight = 1
+
+[languages.en]
+languageCode = 'en'
+languageName = 'English'
+weight = 2
+
 
 
 [Params]
