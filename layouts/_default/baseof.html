@@ -23,9 +23,9 @@
 {{ if $rootHome }}<script src="{{ "news-assets/home-locale.js" | relURL }}" data-home="{{ "" | relURL }}" data-zh-home="{{ "zh-cn/" | relURL }}"></script>{{ end }}
 <link rel="stylesheet" href="{{ "news-assets/styles.css" | relURL }}">
 <script defer src="{{ "news-assets/site.js" | relURL }}"></script>
-{{ with $view.OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ $.Site.Title }}">{{ end }}
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="16x16 32x32 48x48">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="icon" type="image/x-icon" href="{{ "news-assets/favicon-sun.ico" | relURL }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="{{ "news-assets/site-icon.png" | relURL }}" sizes="64x64">
+<link rel="apple-touch-icon" href="{{ "news-assets/apple-touch-sun.png" | relURL }}">
 {{ if and (not $isHome) (ne .Section "news") .IsPage }}{{ partial "mathjax.html" . }}{{ end }}
 {{ if hugo.IsProduction }}{{ partial "xfans/existing-integrations.html" . }}{{ end }}
 </head><body>
