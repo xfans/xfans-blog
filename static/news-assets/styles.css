@@ -170,8 +170,10 @@ kbd {
 
 .prose { margin-top: 12px; font-size: 16.5px; line-height: 1.85; color: var(--text-2); }
 .prose h2 { margin: 52px 0 14px; font-size: 21px; font-weight: 600; color: var(--text); }
-.prose h2::before { content: "## "; font-family: var(--mono); font-weight: 400; color: var(--faint); }
 .prose p { margin: 14px 0; }
+.prose blockquote { margin: 16px 0; padding: 2px 0 2px 16px; border-inline-start: 2px solid var(--border); color: var(--text-2); }
+.prose blockquote p { margin: 6px 0; }
+.prose hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
 .prose strong { color: var(--text); font-weight: 600; }
 .prose ul { margin: 14px 0; padding-left: 0; list-style: none; }
 .prose li { position: relative; padding-left: 22px; margin: 8px 0; }
