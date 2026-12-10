@@ -1,60 +1,40 @@
 {
-  "title": "Codex 周额度重置：去哪里看到账、什么时候要手动领取？",
-  "date": "2026-12-03T00:00:00+08:00",
+  "title": "Codex 周额度重置日历：12 月 2 日、3 日有记录，下次未公布",
+  "date": "2026-12-10T00:00:00+08:00",
   "lastmod": "2026-12-10T00:00:00+08:00",
-  "description": "区分每周自动刷新、额外自动重置和可领取的备用重置。社区存档的时间不等于个人到账时间。",
+  "description": "截至北京时间 12 月 10 日，最近两次公开确认分别是 12 月 2 日 12:44 和 12 月 3 日 15:47。",
   "translationKey": "codex-weekly-limit-reset",
-  "source_kind": "practice",
+  "source_kind": "news",
   "topics": [
     "coding"
   ],
-  "featured": false,
+  "featured": true,
   "author": "xfans.me",
-  "facts": [
-    {
-      "label": "能做什么",
-      "value": "看懂 Usage 页面里的额度和重置时间。"
-    },
-    {
-      "label": "怎么试",
-      "value": "打开 Codex 桌面端 Settings → Usage & billing。"
-    },
-    {
-      "label": "适合谁",
-      "value": "关注 Codex 周用量的开发者。"
-    },
-    {
-      "label": "限制",
-      "value": "12 月 3 日这次的套餐和额度范围未核实。"
-    }
-  ],
   "sources": [
     {
-      "name": "OpenAI 官方重置说明",
-      "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
-      "kind": "原文"
-    },
-    {
-      "name": "12 月 3 日社区存档 / community archive",
+      "name": "NextReset",
       "url": "https://nextreset.org/codex-reset-history/",
-      "kind": "原文"
+      "kind": "社区记录"
     },
     {
-      "name": "Tibo X 原帖地址 / referenced post",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "kind": "原文"
+      "name": "AIHOT",
+      "url": "https://aihot.news/en/codex-reset/history/2026-12-10",
+      "kind": "社区追踪"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex",
+      "kind": "官方"
     }
   ]
 }
 
-[NextReset 社区存档](https://nextreset.org/codex-reset-history/)将北京时间 12 月 3 日 15:47 记录为 Tibo 确认一次公开重置完成的时间。本文未能直接核实 [X 原帖](https://x.com/thsottiaux/status/2128395632465576043)，存档也没有给出确切套餐和覆盖额度。**别把这条消息当成你自己的周额度已到账。**
+**下次什么时候？截至 12 月 10 日下午，没有查到下一次额外重置的公开预告，暂无可信的候选日期。** 12 月 3 日往后推一周得到的 12 月 10 日，不是官方排期。
 
-## 看你的账号，不看社区倒计时
+| 北京时间（UTC+8） | 发生了什么 | 出处 |
+| --- | --- | --- |
+| 12 月 2 日 12:44 | Tibo 发帖确认一轮额外重置完成。 | [原帖](https://x.com/thsottiaux/status/2127987172976529572) |
+| 12 月 3 日 15:47 | Tibo 发帖确认又一轮完成，为目前查到的最近一次。 | [原帖](https://x.com/thsottiaux/status/2128395632465576043) |
+| 12 月 10 日 | 截至下午，未查到新的完成记录或下一轮预告。 | [当天追踪](https://aihot.news/en/codex-reset/history/2026-12-10) |
 
-打开 Codex 桌面端的 **Settings → Usage & billing**，确认账号和工作区，再分别看每项额度及其下一次刷新时间。5 小时额度和周额度的刷新不是同一个时钟。
-
-- **常规刷新**按账号显示的周期发生，不用领取。
-- **额外自动重置**只应用于该次覆盖的账号和额度，不需要手动使用；不会把上限永久调高。
-- **备用重置（banked reset）**是先放到账户里，符合条件时可以用。看 `Available` 里的范围和过期时间，收到不等于已经刷新。
-
-根据[官方说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)，自动重置不一定出现在备用重置历史里，下一次刷新日期也可能因此改变。若用量没有变化，先核对登录账号，不要为了测试就消耗一张备用重置，也不要假定别人到账就等于你的套餐也适用。
+表里是**确认帖时间**，不是每个账号的到账时刻。X 原帖未能直接读取，前两条时间取自 [NextReset 记录](https://nextreset.org/codex-reset-history/)；两次覆盖的账号和额度范围未核实。[OpenAI 说明](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)也没有给这种额外重置承诺固定周期。
