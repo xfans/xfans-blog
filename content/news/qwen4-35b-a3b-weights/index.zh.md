@@ -35,3 +35,9 @@
 通义团队在 12 月 4 日的发布记录里确认 Qwen4-35B-A3B 可下载。模型支持图像和文本输入，权重采用 Apache 2.0 许可，官方另提供 [FP8 版本](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)。
 
 模型卡里写的 3B 是激活参数规模，并非权重总大小。选本地部署版本时，先看权重文件大小和推理框架支持，再决定用哪个精度。
+
+## 原文摘录
+
+> Qwen4-35B-A3B is now available on Hugging Face Hub and ModelScope.
+
+[通义官方发布记录（英文）](https://github.com/QwenLM/Qwen4)

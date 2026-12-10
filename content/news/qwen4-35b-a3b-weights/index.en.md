@@ -35,3 +35,9 @@
 Qwen’s December 4 release notes confirm that the Qwen4-35B-A3B weights are available. The model accepts images and text, and the weights are under Apache 2.0. Qwen also provides an [FP8 version](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8).
 
 The 3B in the name refers to active parameters, not the full weight size. Check the actual weight files and your inference runtime’s support before choosing a version for local deployment.
+
+## Original excerpt
+
+> Qwen4-35B-A3B is now available on Hugging Face Hub and ModelScope.
+
+[Qwen’s release notes](https://github.com/QwenLM/Qwen4)

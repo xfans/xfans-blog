@@ -35,3 +35,9 @@
 Google released Nano Banana 3 on December 8. On the Gemini platform, developers can request a PNG with an alpha channel for assets such as stickers, icons, and game props. The model can also separate a composite image into a background and aligned transparent foreground layers.
 
 Google Cloud’s [developer example](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) shows how to request transparency. To check an output, inspect the alpha channel or place the asset against both light and dark backgrounds. API access requirements depend on which Google product you use.
+
+## Original excerpt
+
+> 4-channel RGBA PNG cutouts with transparent backgrounds
+
+[Google Cloud documentation](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images)

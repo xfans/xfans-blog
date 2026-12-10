@@ -28,3 +28,9 @@
 ## 总结
 
 12 月 7 日，MiniMax 开源了 MFlashKV 中的远程 NVMe SSD 读写引擎。官方原文附 M4 的测试图，以及 SSD 与 HBM 的每 GB 成本口径。
+
+## 原文摘录
+
+> In our MiniMax M4 tests, the SSD-backed KV cache matched the all-HBM baseline on metrics such as time per output token.
+
+[MiniMax 官方公告（英文）](https://www.minimax.io/blog/mflashkv-open)

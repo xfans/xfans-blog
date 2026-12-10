@@ -28,3 +28,9 @@
 ## Summary
 
 On December 7, MiniMax opened the remote NVMe SSD engine used in MFlashKV. The announcement includes the M4 test charts and explains how it compares SSD and HBM costs per gigabyte.
+
+## Original excerpt
+
+> In our MiniMax M4 tests, the SSD-backed KV cache matched the all-HBM baseline on metrics such as time per output token.
+
+[MiniMax’s announcement](https://www.minimax.io/blog/mflashkv-open)

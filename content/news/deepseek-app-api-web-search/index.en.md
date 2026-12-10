@@ -43,3 +43,9 @@
 ## Summary
 
 On November 13, DeepSeek made app features like search, URL reading, and file parsing available with `deepseek-flash`. OCR, speech recognition, and speech synthesis also have standalone endpoints. Tool calls can incur charges in addition to token usage; see DeepSeek’s pricing table in the announcement.
+
+## Original excerpt
+
+> The capabilities behind the DeepSeek App are now available through the DeepSeek API.
+
+[DeepSeek’s announcement](https://api-docs.deepseek.com/news/news261113/)

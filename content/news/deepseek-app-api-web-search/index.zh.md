@@ -43,3 +43,9 @@
 ## 总结
 
 11 月 13 日，DeepSeek 把 App 的搜索、读链接、文件解析等功能开放给 `deepseek-flash` 的 API 调用。OCR、语音识别和语音合成也有独立接口。使用扩展工具时，可能在模型 token 费用之外另计工具费用，具体以原文价目表为准。
+
+## 原文摘录
+
+> 语音及相关底层能力也已开放独立接口（含 OCR、ASR、TTS），支持单独或组合调用。
+
+[DeepSeek 中文公告](https://api-docs.deepseek.com/zh-cn/news/news261113/)
