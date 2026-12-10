@@ -13,25 +13,33 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "DeepSeek 中文公告",
-      "url": "https://api-docs.deepseek.com/zh-cn/news/news261113/",
-      "kind": "Official"
-    },
-    {
-      "name": "DeepSeek English announcement",
+      "name": "Read the official announcement in English",
       "url": "https://api-docs.deepseek.com/news/news261113/",
       "kind": "Official"
     },
     {
-      "name": "DeepSeek Demo",
+      "name": "Chinese original",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news261113/",
+      "kind": "Official"
+    },
+    {
+      "name": "Official demo",
       "url": "https://cdn.deepseek.com/chat-demo",
+      "kind": "Official"
+    },
+    {
+      "name": "Demo source code",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "kind": "Official"
+    },
+    {
+      "name": "Integration guide",
+      "url": "https://api-docs.deepseek.com/guides/build_a_chatbot/",
       "kind": "Official"
     }
   ]
 }
 
-**[Read the official announcement in English](https://api-docs.deepseek.com/news/news261113/) · [Chinese original](https://api-docs.deepseek.com/zh-cn/news/news261113/)**
+## Summary
 
 On November 13, DeepSeek made app features like search, URL reading, and file parsing available with `deepseek-flash`. OCR, speech recognition, and speech synthesis also have standalone endpoints. Tool calls can incur charges in addition to token usage; see DeepSeek’s pricing table in the announcement.
-
-[Official demo](https://cdn.deepseek.com/chat-demo) · [Demo source code](https://github.com/deepseek-ai/chat-demo) · [Integration guide](https://api-docs.deepseek.com/guides/build_a_chatbot/)

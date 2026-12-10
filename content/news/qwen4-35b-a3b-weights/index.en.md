@@ -13,12 +13,12 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "Qwen GitHub",
+      "name": "Official GitHub",
       "url": "https://github.com/QwenLM/Qwen4",
       "kind": "Official"
     },
     {
-      "name": "Hugging Face",
+      "name": "Hugging Face model card",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "kind": "Official"
     },
@@ -30,7 +30,7 @@
   ]
 }
 
-**[Official GitHub](https://github.com/QwenLM/Qwen4) · [Hugging Face model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [ModelScope](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B)**
+## Summary
 
 Qwen’s December 4 release notes confirm that the Qwen4-35B-A3B weights are available. The model accepts images and text, and the weights are under Apache 2.0. Qwen also provides an [FP8 version](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8).
 

@@ -13,19 +13,24 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "Google",
+      "name": "Google 官方发布",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "kind": "官方"
     },
     {
-      "name": "Google Cloud",
+      "name": "官方演示视频",
+      "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
+      "kind": "官方"
+    },
+    {
+      "name": "透明图开发文档",
       "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images",
       "kind": "官方"
     }
   ]
 }
 
-**[Google 官方发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [官方演示视频](https://www.youtube.com/watch?v=Yi4oCQBBYg4) · [透明图开发文档](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images)**
+## 总结
 
 12 月 8 日，Google 发布 Nano Banana 3。开发者可以通过 Gemini 平台直接请求带透明通道的 PNG，用于贴纸、图标或游戏道具。也可以把合成图拆成背景和对齐的透明前景图层。
 

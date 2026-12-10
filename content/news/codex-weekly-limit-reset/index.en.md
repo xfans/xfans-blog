@@ -12,6 +12,16 @@
   "author": "xfans.me",
   "sources": [
     {
+      "name": "Tibo’s December 2 confirmation",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "kind": "Original post"
+    },
+    {
+      "name": "Tibo’s December 3 confirmation",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "kind": "Original post"
+    },
+    {
       "name": "NextReset",
       "url": "https://nextreset.org/codex-reset-history/",
       "kind": "Tracker"
@@ -28,6 +38,8 @@
     }
   ]
 }
+
+## Summary
 
 **When is the next reset? As of the afternoon of December 10 in Beijing, no extra reset had been publicly announced, so there is no reliable date to give.** Counting a week from December 3 does not make December 10 an official reset date.
 

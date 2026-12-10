@@ -13,18 +13,18 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "MiniMax",
+      "name": "Read MiniMax’s announcement",
       "url": "https://www.minimax.io/blog/mflashkv-open",
       "kind": "Official"
     },
     {
-      "name": "MFlashKV GitHub",
+      "name": "Source code and paper",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "kind": "Official"
     }
   ]
 }
 
-**[Read MiniMax’s announcement](https://www.minimax.io/blog/mflashkv-open) · [Source code and paper](https://github.com/MiniMax-AI/MFlashKV)**
+## Summary
 
 On December 7, MiniMax opened the remote NVMe SSD engine used in MFlashKV. The announcement includes the M4 test charts and explains how it compares SSD and HBM costs per gigabyte.

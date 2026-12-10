@@ -13,18 +13,18 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "MiniMax",
+      "name": "读 MiniMax 官方原文",
       "url": "https://www.minimax.io/blog/mflashkv-open",
       "kind": "官方"
     },
     {
-      "name": "MFlashKV GitHub",
+      "name": "源码与论文",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "kind": "官方"
     }
   ]
 }
 
-**[读 MiniMax 官方原文](https://www.minimax.io/blog/mflashkv-open) · [源码与论文](https://github.com/MiniMax-AI/MFlashKV)**
+## 总结
 
 12 月 7 日，MiniMax 开源了 MFlashKV 中的远程 NVMe SSD 读写引擎。官方原文附 M4 的测试图，以及 SSD 与 HBM 的每 GB 成本口径。

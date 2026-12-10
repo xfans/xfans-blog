@@ -13,19 +13,24 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "Xiaomi Research GitHub",
+      "name": "Official project and results",
       "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0",
       "kind": "Official"
     },
     {
-      "name": "Demo",
+      "name": "Local web demo guide",
       "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/demo/README.md",
+      "kind": "Official"
+    },
+    {
+      "name": "Official evaluation pipeline",
+      "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/evaluation_pipeline/README.md",
       "kind": "Official"
     }
   ]
 }
 
-**[Official project and results](https://github.com/xiaomi-research/Xiaomi-OCR-0) · [Local web demo guide](https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/demo/README.md) · [Official evaluation pipeline](https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/evaluation_pipeline/README.md)**
+## Summary
 
 Xiaomi released the weights and technical report on September 30. The repository pairs sample images with reference Markdown, so you can inspect the examples without installing the model.
 

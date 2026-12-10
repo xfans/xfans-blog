@@ -12,6 +12,16 @@
   "author": "xfans.me",
   "sources": [
     {
+      "name": "Tibo 12 月 2 日确认帖",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "kind": "原帖"
+    },
+    {
+      "name": "Tibo 12 月 3 日确认帖",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "kind": "原帖"
+    },
+    {
       "name": "NextReset",
       "url": "https://nextreset.org/codex-reset-history/",
       "kind": "社区记录"
@@ -28,6 +38,8 @@
     }
   ]
 }
+
+## 总结
 
 **下次什么时候？截至 12 月 10 日下午，没有查到下一次额外重置的公开预告，暂无可信的候选日期。** 12 月 3 日往后推一周得到的 12 月 10 日，不是官方排期。
 

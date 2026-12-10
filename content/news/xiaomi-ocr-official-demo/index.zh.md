@@ -13,19 +13,29 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "Xiaomi Research GitHub",
-      "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0",
+      "name": "官方项目与指标",
+      "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/README_zh.md",
       "kind": "官方"
     },
     {
-      "name": "Demo",
+      "name": "本地网页演示指南",
       "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/demo/README.md",
+      "kind": "官方"
+    },
+    {
+      "name": "官方评测流程",
+      "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/evaluation_pipeline/README_zh.md",
+      "kind": "官方"
+    },
+    {
+      "name": "Xiaomi Research GitHub",
+      "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0",
       "kind": "官方"
     }
   ]
 }
 
-**[官方项目与指标](https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/README_zh.md) · [本地网页演示指南](https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/demo/README.md) · [官方评测流程](https://github.com/xiaomi-research/Xiaomi-OCR-0/blob/main/evaluation_pipeline/README_zh.md)**
+## 总结
 
 小米在 9 月 30 日公开了 Xiaomi-OCR-0 的权重和技术报告。GitHub 已经放好输入图片和对应的参考 Markdown，可以直接点开看，不必先装模型。
 

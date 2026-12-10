@@ -13,25 +13,33 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "DeepSeek 中文公告",
+      "name": "读 DeepSeek 官方原文（中文）",
       "url": "https://api-docs.deepseek.com/zh-cn/news/news261113/",
       "kind": "官方"
     },
     {
-      "name": "DeepSeek English announcement",
+      "name": "官方原文（英文）",
       "url": "https://api-docs.deepseek.com/news/news261113/",
       "kind": "官方"
     },
     {
-      "name": "DeepSeek Demo",
+      "name": "官方演示",
       "url": "https://cdn.deepseek.com/chat-demo",
+      "kind": "官方"
+    },
+    {
+      "name": "演示源码",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "kind": "官方"
+    },
+    {
+      "name": "接入指南",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot/",
       "kind": "官方"
     }
   ]
 }
 
-**[读 DeepSeek 官方原文（中文）](https://api-docs.deepseek.com/zh-cn/news/news261113/) · [官方原文（英文）](https://api-docs.deepseek.com/news/news261113/)**
+## 总结
 
 11 月 13 日，DeepSeek 把 App 的搜索、读链接、文件解析等功能开放给 `deepseek-flash` 的 API 调用。OCR、语音识别和语音合成也有独立接口。使用扩展工具时，可能在模型 token 费用之外另计工具费用，具体以原文价目表为准。
-
-[官方演示](https://cdn.deepseek.com/chat-demo) · [演示源码](https://github.com/deepseek-ai/chat-demo) · [接入指南](https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot/)

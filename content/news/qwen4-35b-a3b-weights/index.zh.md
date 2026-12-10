@@ -13,24 +13,24 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "Qwen GitHub",
+      "name": "官方 GitHub",
       "url": "https://github.com/QwenLM/Qwen4",
       "kind": "官方"
     },
     {
-      "name": "Hugging Face",
+      "name": "Hugging Face 模型卡",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "kind": "官方"
     },
     {
-      "name": "ModelScope",
+      "name": "魔搭",
       "url": "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
       "kind": "官方"
     }
   ]
 }
 
-**[官方 GitHub](https://github.com/QwenLM/Qwen4) · [Hugging Face 模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [魔搭](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B)**
+## 总结
 
 通义团队在 12 月 4 日的发布记录里确认 Qwen4-35B-A3B 可下载。模型支持图像和文本输入，权重采用 Apache 2.0 许可，官方另提供 [FP8 版本](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)。
 

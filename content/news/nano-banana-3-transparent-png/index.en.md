@@ -13,19 +13,24 @@
   "author": "xfans.me",
   "sources": [
     {
-      "name": "Google",
+      "name": "Google’s announcement",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "kind": "Official"
     },
     {
-      "name": "Google Cloud",
+      "name": "Official video",
+      "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
+      "kind": "Official"
+    },
+    {
+      "name": "Transparency documentation",
       "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images",
       "kind": "Official"
     }
   ]
 }
 
-**[Google’s announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [Official video](https://www.youtube.com/watch?v=Yi4oCQBBYg4) · [Transparency documentation](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images)**
+## Summary
 
 Google released Nano Banana 3 on December 8. On the Gemini platform, developers can request a PNG with an alpha channel for assets such as stickers, icons, and game props. The model can also separate a composite image into a background and aligned transparent foreground layers.
 
