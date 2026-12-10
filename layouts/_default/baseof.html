@@ -1,22 +1,35 @@
+{{ $rootHome := and .IsHome (eq .Site.Language.Lang "zh") }}
+{{ $isHome := or .IsHome .Params.localized_home }}
+{{ $view := . }}
+{{ if $rootHome }}{{ range .Site.Sites }}{{ if eq .Language.Lang "en" }}{{ $view = .Home }}{{ end }}{{ end }}{{ end }}
+{{ $en := eq $view.Site.Language.Lang "en" }}
 <!doctype html>
-<html lang="{{ .Site.Language.LanguageCode | default .Site.Language.Lang }}">
+<html lang="{{ $view.Site.Language.LanguageCode | default $view.Site.Language.Lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ if .IsHome }}{{ .Site.Title }} | {{ if eq .Site.Language.Lang "en" }}AI news for developers{{ else }}开发者 AI 资讯{{ end }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-{{ with .Description | default (.Summary | plainify) }}<meta name="description" content="{{ . }}">{{ end }}
+<title>{{ if $isHome }}{{ .Site.Title }} | {{ if $en }}AI news for developers{{ else }}开发者 AI 资讯{{ end }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+{{ if $isHome }}<meta name="description" content="{{ if $en }}AI news for developers: model releases, API updates, open source, and what actually works.{{ else }}面向开发者的 AI 资讯：模型发布、API 更新、开源工具和真实使用经验。{{ end }}">{{ else }}{{ with .Description | default (.Summary | plainify) }}<meta name="description" content="{{ . }}">{{ end }}{{ end }}
 {{ if .Site.Params.preview }}<meta name="robots" content="noindex,nofollow">{{ end }}
+{{ if $isHome }}
+<link rel="canonical" href="{{ if $en }}{{ "" | absURL }}{{ else }}{{ "zh-cn/" | absURL }}{{ end }}">
+<link rel="alternate" hreflang="en" href="{{ "" | absURL }}">
+<link rel="alternate" hreflang="zh" href="{{ "zh-cn/" | absURL }}">
+<link rel="alternate" hreflang="x-default" href="{{ "" | absURL }}">
+{{ else }}
 {{ if ne .Kind "404" }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}
+{{ end }}
+{{ if $rootHome }}<script src="{{ "news-assets/home-locale.js" | relURL }}" data-home="{{ "" | relURL }}" data-zh-home="{{ "zh-cn/" | relURL }}"></script>{{ end }}
 <link rel="stylesheet" href="{{ "news-assets/styles.css" | relURL }}">
 <script defer src="{{ "news-assets/site.js" | relURL }}"></script>
-{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ $.Site.Title }}">{{ end }}
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="16x16 32x32 48x48">
-<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
-{{ if and (ne .Section "news") .IsPage }}{{ partial "mathjax.html" . }}{{ end }}
+<link rel="icon" type="image/x-icon" href="{{ "news-assets/favicon-sun.ico" | relURL }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="{{ "news-assets/site-icon.png" | relURL }}" sizes="64x64">
+<link rel="apple-touch-icon" href="{{ "news-assets/apple-touch-sun.png" | relURL }}">
+{{ if and (not $isHome) (ne .Section "news") .IsPage }}{{ partial "mathjax.html" . }}{{ end }}
 {{ if hugo.IsProduction }}{{ partial "xfans/existing-integrations.html" . }}{{ end }}
 </head><body>
-{{ partial "xfans/header.html" . }}
+{{ partial "xfans/header.html" $view }}
 <main class="wrap" id="main">{{ block "main" . }}{{ end }}</main>
-{{ partial "xfans/footer.html" . }}
+{{ partial "xfans/footer.html" $view }}
 </body></html>

@@ -3,11 +3,21 @@ baseURL = 'https://xfans.me/'
 title = 'xfans.me'
 defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = false
+disableKinds = ['rss', 'sitemap']
+
+[outputFormats.unifiedsitemap]
+mediaType = 'application/xml'
+baseName = 'sitemap'
+notAlternative = true
 
 [languages.zh]
 languageCode = 'zh-CN'
 languageName = '中文'
 weight = 1
+
+# Only the default-language home emits the root sitemap, including both languages.
+[languages.zh.outputs]
+home = ['HTML', 'unifiedsitemap']
 
 [languages.en]
 languageCode = 'en'

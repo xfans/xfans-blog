@@ -1,10 +1,10 @@
 # xfans.me
 
-Hugo 模板使用此仓库原构建可用的 **Hugo 0.128.0**。在生产部署配置未核实前，不应直接升级到 0.146 或使用仓库里旧的 `public/` 产物。
+提交前以最近一次成功的 Cloudflare Pages 构建日志为准，使用相同的 Hugo 版本与构建命令。Hugo 0.118.2 已通过云端兼容性验证；仅用 0.128.0 构建通过不能代替部署检查。不直接升级 Hugo，也不把仓库中历史的 `public/` 文件当作新构建产物。
 
 ```sh
 hugo server
-hugo --panicOnWarning --destination /tmp/xfans-site-build
+hugo --panicOnWarning --destination "$(mktemp -d)"
 ```
 
 - `content/news/<slug>/index.zh.md` 与 `index.en.md` 是同一条资讯的两个版本。共用 `translationKey`；写清原始来源。首页只汇总当前语言的资讯，旧笔记保留原详情 URL，不在首页或导航露出。
@@ -14,6 +14,11 @@ hugo --panicOnWarning --destination /tmp/xfans-site-build
 - 站点配置合并至 `hugo.toml`。有意沿用旧构建的路径大小写行为，避免原有小写文章地址变动。
 - 本改动不更新已提交的 `public/`、不改变部署配置。正式部署时需从 Hugo 源码构建。自动采集不在此改动中。
 
+## 首页语言与文章配图
+
+- `/` 输出英文首页。仅在首次到达这个入口时，根据浏览器首选语言决定是否进入 `/zh-cn/`；只有 `zh` 及其区域变体会自动进入中文。点语言链接可手动选择，不重定向已有文章、旧笔记或 `/en/`。
+- 资讯可设置 `card_summary`（首页的较详细简介）及可选的 `cover_image`、`cover_alt`、`cover_caption`。没有图片的文章不显示占位图。图片须为原创、有转载授权或明确可用，并保留适当来源说明。
+
 ## 云端资讯发布
 
-资讯可在云端整理并构建，不依赖本地电脑或本机 GitHub 登录。提交前用 Hugo 0.128.0 构建，检查中英文页面、来源链接和变更范围。通过仅授权本仓库的 GitHub App 将改动提交到独立分支，再向 `master` 发起 PR。维护者审核后手动合并；采集或写稿任务不直接推送 `master`，也不自动合并。
+资讯可在云端整理并构建，不依赖本地电脑或本机 GitHub 登录。提交前在新输出目录构建，检查中英文页面、来源链接、站点地图和变更范围；再按 Cloudflare Pages 的实际构建方式检查预览，避免旧产物混入。通过仅授权本仓库的 GitHub App 将改动提交到独立分支，再向 `master` 发起 PR。维护者审核后手动合并；采集或写稿任务不直接推送 `master`，也不自动合并。

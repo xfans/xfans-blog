@@ -256,3 +256,16 @@ body{font-size:16px}
 .prose a { overflow-wrap: anywhere; }
 
 .logo img{display:inline-block;vertical-align:middle;margin-right:7px;border-radius:4px}.demo-video{margin:28px 0}.demo-video h2{font-size:1.25rem;margin-bottom:12px}.demo-video iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#15161a;border-radius:8px}.demo-video p{margin-top:8px}.demo-video a{color:var(--accent);text-decoration:underline}
+
+
+/* Readable introductions and optional editorial covers. */
+.intro-summary { max-width: 670px; margin-top: 14px; color: var(--text-2); line-height: 1.8; text-wrap: pretty; }
+.entry:has(.entry-cover)::after { display: block; clear: both; content: ""; }
+.entry-cover { float: right; width: clamp(116px, 24%, 190px); margin: 0 0 8px 18px; }
+.entry-cover img, .article-cover img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.article-cover { margin: 24px 0 12px; }
+.article-cover figcaption { margin-top: 8px; color: var(--muted); font-size: 12px; }
+@media (max-width: 520px) {
+  .entry-cover { width: min(36%, 132px); margin-left: 12px; }
+  .intro-summary { font-size: 14px; }
+}
