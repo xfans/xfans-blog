@@ -1,0 +1,32 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- $enHome := "" | absURL }}
+{{- $zhHome := "zh-cn/" | absURL }}
+{{- range .Data.Pages }}
+  {{- $enHomePage := and .IsHome (eq .Site.Language.Lang "en") }}
+  {{- $zhHomePage := .Params.localized_home }}
+  {{- if and (not .Sitemap.Disable) (or (not .IsHome) $enHomePage) }}
+  <url>
+    <loc>{{ if $enHomePage }}{{ $enHome }}{{ else }}{{ .Permalink }}{{ end }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</lastmod>
+    {{- end }}
+    {{- with .Sitemap.ChangeFreq }}
+    <changefreq>{{ . }}</changefreq>
+    {{- end }}
+    {{- if ge .Sitemap.Priority 0.0 }}
+    <priority>{{ .Sitemap.Priority }}</priority>
+    {{- end }}
+    {{- if or $enHomePage $zhHomePage }}
+    <xhtml:link rel="alternate" hreflang="en" href="{{ $enHome }}" />
+    <xhtml:link rel="alternate" hreflang="zh" href="{{ $zhHome }}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ $enHome }}" />
+    {{- else if .IsTranslated }}
+    {{- range .AllTranslations }}
+    <xhtml:link rel="alternate" hreflang="{{ .Language.LanguageCode | default .Language.Lang }}" href="{{ .Permalink }}" />
+    {{- end }}
+    {{- end }}
+  </url>
+  {{- end }}
+{{- end }}
+</urlset>

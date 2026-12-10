@@ -3,6 +3,7 @@ baseURL = 'https://xfans.me/'
 title = 'xfans.me'
 defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = false
+disableKinds = ['rss']
 
 [languages.zh]
 languageCode = 'zh-CN'
