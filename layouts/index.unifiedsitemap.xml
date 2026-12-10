@@ -2,7 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {{- $enHome := "" | absURL }}
 {{- $zhHome := "zh-cn/" | absURL }}
-{{- range .Data.Pages }}
+{{- range .Site.Sites }}
+{{- range .Pages }}
   {{- $enHomePage := and .IsHome (eq .Site.Language.Lang "en") }}
   {{- $zhHomePage := .Params.localized_home }}
   {{- if or (not .IsHome) $enHomePage }}
@@ -28,5 +29,6 @@
     {{- end }}
   </url>
   {{- end }}
+{{- end }}
 {{- end }}
 </urlset>
