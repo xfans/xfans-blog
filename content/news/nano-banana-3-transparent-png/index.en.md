@@ -27,17 +27,18 @@
       "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images",
       "kind": "Official"
     }
-  ]
+  ],
+  "sources_in_body": true
 }
 
-## Summary
+On December 8, Google announced Nano Banana 3. Its image API can return PNGs with a real alpha channel, useful for stickers, icons, and game assets that need to be placed over other artwork.
 
-Google released Nano Banana 3 on December 8. On the Gemini platform, developers can request a PNG with an alpha channel for assets such as stickers, icons, and game props. The model can also separate a composite image into a background and aligned transparent foreground layers.
+---
 
-Google Cloud’s [developer example](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) shows how to request transparency. To check an output, inspect the alpha channel or place the asset against both light and dark backgrounds. API access requirements depend on which Google product you use.
-
-## Original excerpt
+- **Transparent images:** The Gemini platform returns four-channel RGBA PNG cutouts, whether you generate an asset from text or extract a subject from an existing image. Request transparent background and PNG output when you need an alpha channel; JPEG cannot carry it.
+- **Layers and editing:** The model can separate a composite into a background and aligned transparent foreground layers. It can also edit a masked region. Google’s model documentation lists output up to 8K and editable layered SVGs.
+- **Availability:** Google is rolling the model out across products including the Gemini app. Developers can use it on the Gemini platform and the paid Gemini API tier. Feature availability varies by entry point. [Google’s official video](https://www.youtube.com/watch?v=Yi4oCQBBYg4)
 
 > 4-channel RGBA PNG cutouts with transparent backgrounds
 
-[Google Cloud documentation](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images)
+[Google Cloud documentation](https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images) · [Google’s announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)

@@ -37,15 +37,19 @@
       "url": "https://api-docs.deepseek.com/guides/build_a_chatbot/",
       "kind": "Official"
     }
-  ]
+  ],
+  "sources_in_body": true
 }
 
-## Summary
+On November 13, DeepSeek opened its app’s web search, file parsing, link reading, and safety checks to API developers. These tools are available through `deepseek-flash`.
 
-On November 13, DeepSeek made app features like search, URL reading, and file parsing available with `deepseek-flash`. OCR, speech recognition, and speech synthesis also have standalone endpoints. Tool calls can incur charges in addition to token usage; see DeepSeek’s pricing table in the announcement.
+---
 
-## Original excerpt
+- **Supported interfaces:** V4.1-Flash (`deepseek-flash`) works with Messages, Responses, and Chat Completions. DeepSeek runs the tools and assembles the context on its servers.
+- **Search and URL reading:** `deepseek_web_search` can return cited web or image results in non-thinking mode. In thinking mode the model can search and read pages across multiple reasoning steps. `deepseek_read_url` lets it open a link the user supplied.
+- **Files and speech:** Upload PDFs, Office documents, or images to add parsed content to the conversation. Search, Fetch, OCR, ASR, and TTS are also available as standalone tools. Optional safety checks can flag inputs or outputs and return a refusal.
+- **Billing and demo:** Tool calls are billed in addition to model tokens. DeepSeek’s open-source chat demo can import conversation history. [Try the demo](https://cdn.deepseek.com/chat-demo) · [Source code](https://github.com/deepseek-ai/chat-demo)
 
 > The capabilities behind the DeepSeek App are now available through the DeepSeek API.
 
-[DeepSeek’s announcement](https://api-docs.deepseek.com/news/news261113/)
+[DeepSeek’s announcement](https://api-docs.deepseek.com/news/news261113/) · [Chinese original](https://api-docs.deepseek.com/zh-cn/news/news261113/) · [Integration guide](https://api-docs.deepseek.com/guides/build_a_chatbot/)

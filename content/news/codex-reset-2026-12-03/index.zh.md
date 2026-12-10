@@ -2,7 +2,7 @@
   "title": "Tibo 确认 12 月 3 日的 Codex 重置已完成",
   "date": "2026-12-03T15:47:17+08:00",
   "lastmod": "2026-12-10T00:00:00+08:00",
-  "description": "12 月 3 日 15:47（北京时间），Tibo 在 X 上确认这轮 Codex 重置已完成。",
+  "description": "Tibo 在北京时间 12 月 3 日下午确认完成。",
   "translationKey": "codex-reset-2026-12-03",
   "source_kind": "news",
   "topics": [
@@ -13,6 +13,8 @@
 }
 
 12 月 3 日 15:47（北京时间），Tibo 在 X 上确认这轮 Codex 重置已完成。
+
+---
 
 > My dot just confirmed that the reset is done
 

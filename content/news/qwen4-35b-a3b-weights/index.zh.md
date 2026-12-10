@@ -27,17 +27,18 @@
       "url": "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
       "kind": "官方"
     }
-  ]
+  ],
+  "sources_in_body": true
 }
 
-## 总结
+12 月 4 日，通义团队确认 Qwen4-35B-A3B 权重可以下载。这是一个支持图像和文本输入的模型，权重采用 Apache 2.0 许可，另有官方 FP8 版。
 
-通义团队在 12 月 4 日的发布记录里确认 Qwen4-35B-A3B 可下载。模型支持图像和文本输入，权重采用 Apache 2.0 许可，官方另提供 [FP8 版本](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)。
+---
 
-模型卡里写的 3B 是激活参数规模，并非权重总大小。选本地部署版本时，先看权重文件大小和推理框架支持，再决定用哪个精度。
+模型卡给出的语言模型参数口径是 **35B、每次激活 3B**，另列 20B 的 n-gram 嵌入与 2B 的多 token 预测模块。3B 说的是推理时的激活规模，不能按 3B 模型估算下载大小或部署内存。
 
-## 原文摘录
+通义列出的原生上下文是 **1,048,576 token**，推理架构混合使用线性注意力和稀疏注意力。模型卡列出 SGLang、vLLM、TokenSpeed 等服务端方案，也列出 llama.cpp、Ollama 等本地推理引擎。能否用到最大上下文取决于具体权重格式、框架和设备。[官方 FP8 权重](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
 
 > Qwen4-35B-A3B is now available on Hugging Face Hub and ModelScope.
 
-[通义官方发布记录（英文）](https://github.com/QwenLM/Qwen4)
+[通义官方发布记录（英文）](https://github.com/QwenLM/Qwen4) · [Hugging Face 模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [魔搭](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B)

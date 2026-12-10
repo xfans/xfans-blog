@@ -12,5 +12,5 @@
 {{ end }}
 {{ if .Params.facts }}<section class="tldr" aria-label="TL;DR"><div class="label">TL;DR</div>{{ partial "xfans/facts.html" . }}</section>{{ end }}
 <div class="prose">{{ .Content }}</div>
-{{ with .Params.sources }}<section class="refs"><h2 class="label">{{ if $en }}Original sources{{ else }}参考与原始出处{{ end }}</h2><ol>{{ range $i,$s := . }}<li><span class="n">[{{ add $i 1 }}]</span><span class="tag">{{ $s.kind }}</span><a href="{{ $s.url }}">{{ $s.name }}</a></li>{{ end }}</ol></section>{{ end }}
+{{ if not .Params.sources_in_body }}{{ with .Params.sources }}<section class="refs"><h2 class="label">{{ if $en }}Original sources{{ else }}参考与原始出处{{ end }}</h2><ol>{{ range $i,$s := . }}<li><span class="n">[{{ add $i 1 }}]</span><span class="tag">{{ $s.kind }}</span><a href="{{ $s.url }}">{{ $s.name }}</a></li>{{ end }}</ol></section>{{ end }}{{ end }}
 </article>{{ end }}

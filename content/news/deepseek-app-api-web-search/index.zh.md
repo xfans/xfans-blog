@@ -37,15 +37,19 @@
       "url": "https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot/",
       "kind": "官方"
     }
-  ]
+  ],
+  "sources_in_body": true
 }
 
-## 总结
+11 月 13 日，DeepSeek 把 App 的联网搜索、文件解析、链接读取和安全审核开放给 API 开发者。调用 `deepseek-flash` 就能接入，不必另搭搜索服务。
 
-11 月 13 日，DeepSeek 把 App 的搜索、读链接、文件解析等功能开放给 `deepseek-flash` 的 API 调用。OCR、语音识别和语音合成也有独立接口。使用扩展工具时，可能在模型 token 费用之外另计工具费用，具体以原文价目表为准。
+---
 
-## 原文摘录
+- **接入范围**：V4.1-Flash（`deepseek-flash`）支持 Messages、Responses、Chat Completions 三种接口。工具执行与上下文拼接由 DeepSeek 服务端完成。
+- **搜索和读网页**：启用 `deepseek_web_search` 后，非思考模式可搜网页或图片并附引用，思考模式则可在推理中多轮搜索和读链接。若用户已给网址，可开启 `deepseek_read_url` 让模型读取。
+- **文件和语音**：可上传 PDF、Office 文档或图片，解析结果会进入对话上下文。Search、Fetch、OCR、ASR、TTS 也能单独调用。可选安全审核会检查输入和输出，命中规则时返回拒答标识。
+- **费用和演示**：扩展工具调用在模型 token 费之外另计费。DeepSeek 的开源聊天 Demo 支持导入历史对话。[试用 Demo](https://cdn.deepseek.com/chat-demo) · [源码](https://github.com/deepseek-ai/chat-demo)
 
 > 语音及相关底层能力也已开放独立接口（含 OCR、ASR、TTS），支持单独或组合调用。
 
-[DeepSeek 中文公告](https://api-docs.deepseek.com/zh-cn/news/news261113/)
+[DeepSeek 中文公告](https://api-docs.deepseek.com/zh-cn/news/news261113/) · [官方原文（英文）](https://api-docs.deepseek.com/news/news261113/) · [接入指南](https://api-docs.deepseek.com/zh-cn/guides/build_a_chatbot/)

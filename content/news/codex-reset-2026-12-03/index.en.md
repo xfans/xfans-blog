@@ -2,7 +2,7 @@
   "title": "Tibo confirms the December 3 Codex reset is complete",
   "date": "2026-12-03T15:47:17+08:00",
   "lastmod": "2026-12-10T00:00:00+08:00",
-  "description": "At 07:47 UTC on December 3, Tibo confirmed on X that the Codex reset was complete.",
+  "description": "Tibo posted confirmation on the morning of December 3 UTC.",
   "translationKey": "codex-reset-2026-12-03",
   "source_kind": "news",
   "topics": [
@@ -13,6 +13,8 @@
 }
 
 At 07:47 UTC on December 3, Tibo confirmed on X that the Codex reset was complete.
+
+---
 
 > My dot just confirmed that the reset is done
 

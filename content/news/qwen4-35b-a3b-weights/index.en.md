@@ -27,17 +27,18 @@
       "url": "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
       "kind": "Official"
     }
-  ]
+  ],
+  "sources_in_body": true
 }
 
-## Summary
+On December 4, the Qwen team confirmed that Qwen4-35B-A3B weights were available to download. The model accepts image and text input, is licensed under Apache 2.0, and has an official FP8 variant.
 
-Qwen’s December 4 release notes confirm that the Qwen4-35B-A3B weights are available. The model accepts images and text, and the weights are under Apache 2.0. Qwen also provides an [FP8 version](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8).
+---
 
-The 3B in the name refers to active parameters, not the full weight size. Check the actual weight files and your inference runtime’s support before choosing a version for local deployment.
+The model card lists **35B language-model parameters with 3B active**, plus 20B for n-gram embeddings and 2B for multi-token prediction. The 3B figure describes active parameters, so it does not tell you how large the download is or how much memory is needed to serve the model.
 
-## Original excerpt
+Qwen lists a native context of **1,048,576 tokens** and a hybrid architecture that combines linear and sparse attention. The model card points to SGLang, vLLM, and TokenSpeed for serving, alongside local engines such as llama.cpp and Ollama. The usable context in a deployment depends on the weight format, runtime, and hardware. [Official FP8 weights](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
 
 > Qwen4-35B-A3B is now available on Hugging Face Hub and ModelScope.
 
-[Qwen’s release notes](https://github.com/QwenLM/Qwen4)
+[Qwen’s release notes](https://github.com/QwenLM/Qwen4) · [Hugging Face model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [ModelScope](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B)

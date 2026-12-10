@@ -17,15 +17,16 @@
       "url": "https://github.com/xiaomi-research/Xiaomi-OCR-0",
       "kind": "Official"
     }
-  ]
+  ],
+  "sources_in_body": true
 }
 
-## Summary
+On September 30, Xiaomi released the weights and technical report for Xiaomi-OCR-0, a 0.8B vision-language model for text recognition and structured document parsing.
 
-On September 30, Xiaomi released Xiaomi-OCR-0, a 0.8B model for text recognition and structured document parsing, alongside its weights and technical report.
+---
 
-## Original excerpt
+Xiaomi lists three uses: converting document pages to structured Markdown with HTML tables and LaTeX formulas, extracting selected fields into JSON, and answering questions about text or content in document images. Xiaomi Research published both the weights and the technical report.
 
 > Technical report published and model weights released.
 
-[Xiaomi’s GitHub release notes](https://github.com/xiaomi-research/Xiaomi-OCR-0)
+[Xiaomi’s GitHub release notes](https://github.com/xiaomi-research/Xiaomi-OCR-0) · [Model weights](https://huggingface.co/SeerRay-Lab/Xiaomi-OCR-0)
