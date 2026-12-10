@@ -1,9 +1,8 @@
 {{ $en := eq .Site.Language.Lang "en" }}{{ $home := .Site.Home }}
 <header class="site-header"><div class="wrap header-inner">
-<a class="logo" href="{{ $home.RelPermalink }}">xfans<span class="dot">.</span>me<span class="cursor" aria-hidden="true">_</span></a>
+<a class="logo" href="{{ $home.RelPermalink }}"><img src="{{ "news-assets/site-icon.png" | relURL }}" width="22" height="22" alt="">xfans<span class="dot">.</span>me<span class="cursor" aria-hidden="true">_</span></a>
 <nav class="nav" aria-label="{{ if $en }}Main navigation{{ else }}主导航{{ end }}">
 <a class="{{ if .IsHome }}active{{ end }}" href="{{ $home.RelPermalink }}">{{ if $en }}Home{{ else }}首页{{ end }}</a>
-<a href="{{ $home.RelPermalink }}#notes">{{ if $en }}Dev notes{{ else }}开发笔记{{ end }}</a>
 {{ if .IsHome }}<button id="open-search" class="search" type="button" aria-expanded="false" aria-controls="search-form"><span>{{ if $en }}Search{{ else }}搜索{{ end }}</span><kbd>⌘/Ctrl K</kbd></button>{{ end }}
 {{ range .Translations }}<a class="lang" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ if eq .Language.Lang "en" }}EN{{ else }}中文{{ end }}</a>{{ end }}
 </nav></div></header>

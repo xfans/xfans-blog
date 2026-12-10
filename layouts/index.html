@@ -20,7 +20,4 @@
 <div class="meta">{{ partial "xfans/badge.html" . }}{{ with .Params.sources }}<span>{{ (index . 0).name }}</span>{{ end }}</div>
 <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>{{ with .Description }}<p>{{ . }}</p>{{ end }}{{ if .Params.featured }}{{ partial "xfans/facts.html" . }}{{ end }}</article>{{ end }}
 </div></div>{{ end }}<p id="no-results" hidden>{{ if $en }}No matching articles.{{ else }}没有匹配的文章。{{ end }}</p></section>
-<div class="section-title" id="notes"><span>{{ if $en }}Dev notes{{ else }}开发笔记{{ end }}</span>{{ with (index .Sites 0).GetPage "/post" }}<a href="{{ .RelPermalink }}">{{ if $en }}All dev notes{{ else }}全部笔记{{ end }}</a>{{ end }}</div>
-
-<ul class="notes">{{ range first 5 (where (where (index .Sites 0).RegularPages "Section" "ne" "news") "Params.preview_fixture" "ne" true) }}<li><a href="{{ .RelPermalink }}"><time class="date">{{ .Date.Format "2006-01-02" }}</time><span>{{ .Title }}</span></a></li>{{ end }}</ul>
 {{ end }}
