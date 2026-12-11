@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111820"/>
+  <path d="M64 125H1136M64 510H1136" stroke="#354352"/>
+  <circle cx="74" cy="76" r="9" fill="#ffae70"/>
+  <text x="100" y="84" fill="#ffae70" font-size="22" letter-spacing="3" font-family="monospace">AVAILABILITY</text>
+  <text x="64" y="232" fill="#f4f6fa" font-size="76" font-weight="700" font-family="system-ui, sans-serif">Claude Duet</text>
+  <rect x="64" y="289" width="344" height="142" rx="14" fill="#1c2935" stroke="#415565"/>
+  <text x="90" y="338" fill="#ffae70" font-family="monospace" font-size="20">01</text>
+  <text x="90" y="393" fill="#f4f6fa" font-family="system-ui, sans-serif" font-size="27" font-weight="600">RESEARCH PREVIEW</text>
+  <rect x="428" y="289" width="344" height="142" rx="14" fill="#1c2935" stroke="#415565"/>
+  <text x="454" y="338" fill="#ffae70" font-family="monospace" font-size="20">02</text>
+  <text x="454" y="393" fill="#f4f6fa" font-family="system-ui, sans-serif" font-size="27" font-weight="600">150+ COUNTRIES</text>
+  <rect x="792" y="289" width="344" height="142" rx="14" fill="#1c2935" stroke="#415565"/>
+  <text x="818" y="338" fill="#ffae70" font-family="monospace" font-size="20">03</text>
+  <text x="818" y="393" fill="#f4f6fa" font-family="system-ui, sans-serif" font-size="27" font-weight="600">NO WAITLIST</text>
+  <text x="64" y="568" fill="#d1dce8" font-size="25" font-family="system-ui, sans-serif">Claude   /   Duet   /   Claude Code  •  Shared plan limits</text>
+  <text x="1024" y="568" fill="#8496a9" font-size="21" font-family="monospace">xfans.me</text>
+</svg>
