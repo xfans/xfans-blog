@@ -34,7 +34,7 @@ Anthropic has ended Claude Duet’s research preview and removed its waitlist. P
 
 Duet has its own cloud computer and browser, so a task can keep running after you step away. You could ask it to prototype a website change from meeting notes or start a Claude Code session from Duet. Its work still counts toward the same plan limits as Claude and Claude Code.
 
-The rollout covers more than 150 countries on iOS, Android, Mac, and the web. It does not yet include the EEA, UK, or Switzerland. Enterprise customers can request private beta access. Anthropic dates the announcement December 10, while the official X post appeared early December 11 in Beijing.
+The rollout covers more than 150 countries on iOS, Android, Mac, and the web. It does not yet include the EEA, UK, or Switzerland. Enterprise customers can request private beta access. Mainland China is not on [Anthropic’s general list of supported regions](https://www.anthropic.com/legal/supported-regions). Anthropic dates the announcement December 10, while the official X post appeared early December 11 in Beijing.
 
 > available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.
 

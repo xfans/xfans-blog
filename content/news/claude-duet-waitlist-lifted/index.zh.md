@@ -34,7 +34,7 @@ Anthropic 宣布，Claude Duet 结束研究预览并取消候补。在已支持�
 
 Duet 有独立的云端电脑和浏览器。比如开完会，可以让它根据会议记录先做一个站点更新原型；开发任务也可以从 Duet 启动 Claude Code 会话。任务可以在你离开电脑后继续，但公告没有为这类工作另给额度：Duet 和 Claude、Claude Code 共用同一订阅的用量限制。
 
-目前支持 iOS、Android、Mac 和网页端，覆盖 150 多个国家和地区。欧洲经济区、英国和瑞士尚未纳入本次开放；Enterprise 可以申请私测。公告页面标注 12 月 10 日，Claude 官方 X 帖发布时已是北京时间 12 月 11 日凌晨。
+目前支持 iOS、Android、Mac 和网页端，覆盖 150 多个国家和地区。欧洲经济区、英国和瑞士尚未纳入本次开放；Enterprise 可以申请私测。中国大陆也不在 [Anthropic 通用支持地区名单](https://www.anthropic.com/legal/supported-regions) 中。公告页面标注 12 月 10 日，Claude 官方 X 帖发布时已是北京时间 12 月 11 日凌晨。
 
 > available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.
 
