@@ -33,7 +33,7 @@
   "card_summary": "Tibo posted at 05:00 Beijing time that a reset would land by noon, then confirmed it at 12:09 on December 12."
 }
 
-Tibo confirmed that the Codex usage reset had landed at **12:09 p.m. Beijing time on December 12** (**8:09 p.m. PST on December 11**).
+At **12:09 p.m. Beijing time on December 12** (**8:09 p.m. PST on December 11**), Tibo confirmed that the Codex usage reset had landed.
 
 ---
 
